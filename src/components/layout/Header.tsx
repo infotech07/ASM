@@ -56,12 +56,12 @@ export function Header() {
             <motion.div
               whileHover={{ scale: 1.05 }}
               transition={{ type: "spring", stiffness: 400, damping: 10 }}
-              className={`p-1 rounded-lg transition-all duration-300 ${scrolled ? "bg-white/5 backdrop-blur-sm border border-white/5" : ""}`}
+              className="p-1 rounded-lg transition-all duration-300"
             >
               <img
                 src={asmLogo}
                 alt="ASM Construction & Development"
-                className="h-16 sm:h-20 w-auto object-contain transition-all duration-300 drop-shadow-md brightness-0 invert opacity-90 hover:opacity-100"
+                className={`w-auto object-contain transition-all duration-300 drop-shadow-md brightness-0 invert opacity-90 hover:opacity-100 ${scrolled ? "h-10 md:h-14" : "h-14 md:h-20"}`}
               />
             </motion.div>
           </Link>

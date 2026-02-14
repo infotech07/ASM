@@ -82,9 +82,12 @@ export function ServicesOverview() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6, delay: index * 0.1 }}
-              whileHover={{ y: -8 }}
+              whileHover={{ y: -10 }}
             >
-              <div className="group relative h-full rounded-2xl overflow-hidden glass-card hover:border-accent/30 hover:shadow-gold transition-all duration-500">
+              <div className="group relative h-full rounded-2xl overflow-hidden glass-card hover:border-accent/50 hover:shadow-2xl hover:shadow-gold/20 transition-all duration-500 bg-white/5 backdrop-blur-md">
+                {/* Spotlight Gradient */}
+                <div className="absolute inset-0 bg-gradient-to-b from-white/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none z-0" />
+
                 {/* Service Image */}
                 <div className="aspect-[16/10] overflow-hidden relative">
                   <div className="absolute inset-0 bg-charcoal-dark/20 group-hover:bg-charcoal-dark/0 transition-colors duration-500 z-10" />
@@ -99,7 +102,7 @@ export function ServicesOverview() {
                   </div>
                 </div>
 
-                <div className="p-6 pt-10">
+                <div className="p-6 pt-10 relative z-10">
                   <h3 className="text-2xl font-heading font-semibold text-white mb-3 group-hover:text-accent transition-colors">{service.title}</h3>
                   <p className="text-white/60 text-sm mb-4 leading-relaxed">{service.description}</p>
                   <Link to={service.href} className="inline-flex items-center text-accent text-sm font-medium hover:text-white transition-colors group/link">

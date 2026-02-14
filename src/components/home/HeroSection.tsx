@@ -20,8 +20,8 @@ export function HeroSection() {
 
       {/* Cinematic Overlay - Premium Mesh Gradient */}
       {/* Cinematic Overlay - Premium Mesh Gradient - Increased Contrast */}
-      <div className="absolute inset-0 bg-gradient-to-br from-charcoal/90 via-charcoal/85 to-charcoal-dark/95 z-0" />
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,transparent_0%,rgba(0,0,0,0.6)_100%)] z-0" />
+      <div className="absolute inset-0 bg-gradient-to-br from-charcoal/50 via-charcoal/40 to-charcoal-dark/60 z-0" />
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,transparent_0%,rgba(0,0,0,0.4)_100%)] z-0" />
 
       {/* Animated Particles/Texture */}
       <div className="absolute inset-0 opacity-[0.03] pointer-events-none">

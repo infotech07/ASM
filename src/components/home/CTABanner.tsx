@@ -5,9 +5,10 @@ import { motion } from "framer-motion";
 
 export function CTABanner() {
   return (
-    <section className="py-24 relative overflow-hidden">
-      {/* Dynamic Gold Gradient Background */}
-      <div className="absolute inset-0 bg-gradient-to-br from-yellow-700 via-yellow-600 to-amber-700 animate-shimmer bg-[length:200%_100%]" />
+    <section className="py-12 md:py-16 relative overflow-hidden bg-charcoal-dark">
+      {/* Static Premium Background - Deep Charcoal with Gold Glow */}
+      <div className="absolute inset-0 bg-charcoal-dark" />
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(212,175,55,0.15)_0%,transparent_70%)]" />
       <div className="absolute inset-0 bg-black/20 backdrop-blur-[1px]" />
 
       {/* Pattern Overlay */}
@@ -23,27 +24,28 @@ export function CTABanner() {
           transition={{ duration: 0.8 }}
           className="max-w-4xl mx-auto text-center"
         >
-          <div className="inline-block p-4 rounded-full bg-white/20 backdrop-blur-md border border-white/30 mb-8 shadow-2xl">
-            <Home className="w-8 h-8 text-white" />
+          <div className="inline-block p-3 rounded-full bg-white/10 backdrop-blur-md border border-white/20 mb-6 shadow-xl">
+            <Home className="w-6 h-6 text-accent" />
           </div>
 
-          <h2 className="text-3xl md:text-6xl font-heading font-bold text-white mb-6 leading-tight drop-shadow-md">
-            Let's Build Something <br /><span className="italic font-serif">Extraordinary</span>
+          <h2 className="text-3xl md:text-5xl font-heading font-bold text-white mb-4 leading-tight drop-shadow-md">
+            Let's Build Something <span className="italic font-serif text-gradient-gold">Extraordinary</span>
           </h2>
 
-          <p className="text-white/90 text-lg md:text-xl mb-10 max-w-2xl mx-auto font-light leading-relaxed drop-shadow-sm">
+          <p className="text-white/80 text-base md:text-lg mb-8 max-w-2xl mx-auto font-light leading-relaxed drop-shadow-sm">
             Ready to start your construction journey? Contact ASM Construction today for a consultation that defines excellence.
           </p>
 
           {/* Detailed Contact Numbers */}
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-6 mb-10 text-white font-medium">
-            <div className="flex items-center gap-2 bg-black/20 px-6 py-3 rounded-full backdrop-blur-sm border border-white/10 hover:bg-black/30 transition-colors">
-              <Phone className="w-4 h-4" />
-              <span>Akram Shaikh: +91 7724-014274</span>
+          {/* Detailed Contact Numbers - Compact */}
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-8 text-white/90 font-medium text-sm">
+            <div className="flex items-center gap-2 bg-white/5 px-4 py-2 rounded-full backdrop-blur-sm border border-white/10 hover:bg-white/10 transition-colors">
+              <Phone className="w-3 h-3 text-accent" />
+              <span>Akram: +91 7724-014274</span>
             </div>
-            <div className="flex items-center gap-2 bg-black/20 px-6 py-3 rounded-full backdrop-blur-sm border border-white/10 hover:bg-black/30 transition-colors">
-              <Phone className="w-4 h-4" />
-              <span>Irfan Shaikh: +91 78690-67365</span>
+            <div className="flex items-center gap-2 bg-white/5 px-4 py-2 rounded-full backdrop-blur-sm border border-white/10 hover:bg-white/10 transition-colors">
+              <Phone className="w-3 h-3 text-accent" />
+              <span>Irfan: +91 78690-67365</span>
             </div>
           </div>
 
@@ -59,8 +61,8 @@ export function CTABanner() {
               target="_blank"
               rel="noopener noreferrer"
             >
-              <Button size="lg" className="bg-charcoal-dark hover:bg-black text-white px-10 py-8 text-xl shadow-xl hover:shadow-2xl transition-all duration-300 w-full sm:w-auto rounded-full border border-white/10 hover:scale-105 active:scale-95">
-                <Phone className="w-6 h-6 mr-3 text-accent" />
+              <Button size="lg" className="bg-gradient-gold hover:bg-accent text-charcoal-dark px-8 py-6 text-lg shadow-gold/20 hover:shadow-gold/40 shadow-xl transition-all duration-300 w-full sm:w-auto rounded-full hover:scale-105 active:scale-95 font-bold">
+                <Phone className="w-5 h-5 mr-2" />
                 Call Now
               </Button>
             </a>
@@ -68,10 +70,10 @@ export function CTABanner() {
               <Button
                 size="lg"
                 variant="outline"
-                className="bg-white/10 hover:bg-white/20 text-white border-white/30 backdrop-blur-md px-8 py-7 text-lg w-full sm:w-auto rounded-full transition-all duration-300"
+                className="bg-white/5 hover:bg-white/10 text-white border-white/20 backdrop-blur-md px-8 py-6 text-lg w-full sm:w-auto rounded-full transition-all duration-300"
               >
                 Request a Quote
-                <ArrowRight className="w-5 h-5 ml-3" />
+                <ArrowRight className="w-4 h-4 ml-2" />
               </Button>
             </Link>
           </motion.div>

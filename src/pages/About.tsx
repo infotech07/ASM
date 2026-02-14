@@ -56,8 +56,8 @@ export default function About() {
       {/* Hero Section */}
       <section className="relative pt-32 pb-12 md:pt-48 md:pb-24 overflow-hidden">
         <img src={heroAboutImg} alt="About ASM Construction" className="absolute inset-0 w-full h-full object-cover" />
-        <div className="absolute inset-0 bg-charcoal/90" />
-        <div className="absolute inset-0 bg-gradient-to-b from-transparent via-charcoal/50 to-charcoal" />
+        <div className="absolute inset-0 bg-charcoal/50" />
+        <div className="absolute inset-0 bg-gradient-to-b from-transparent via-charcoal/30 to-charcoal" />
 
         <div className="container mx-auto px-4 relative z-10">
           <motion.div
@@ -128,7 +128,7 @@ export default function About() {
                   className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                   loading="lazy"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-charcoal/80 to-transparent opacity-60" />
+                <div className="absolute inset-0 bg-gradient-to-t from-charcoal/60 to-transparent opacity-40" />
               </div>
 
               {/* Floating Stat Card */}
@@ -156,13 +156,14 @@ export default function About() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6 }}
-              className="glass-card p-8 md:p-10 hover-lift"
+              className="glass-card p-8 md:p-10 hover-lift group relative overflow-hidden rounded-2xl border border-white/10 hover:border-accent/40 transition-all duration-500"
             >
-              <div className="w-14 h-14 rounded-2xl bg-accent/20 flex items-center justify-center mb-6 text-accent">
+              <div className="absolute inset-0 bg-gradient-to-br from-accent/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none" />
+              <div className="w-14 h-14 rounded-2xl bg-accent/10 border border-accent/20 flex items-center justify-center mb-6 text-accent group-hover:scale-110 transition-transform duration-500 shadow-[0_0_15px_rgba(234,179,8,0.2)]">
                 <Target className="w-7 h-7" />
               </div>
-              <h3 className="text-2xl md:text-3xl font-heading font-bold text-white mb-4">Our Mission</h3>
-              <p className="text-white/70 leading-relaxed text-base md:text-lg">
+              <h3 className="text-2xl md:text-3xl font-heading font-bold text-white mb-4 group-hover:text-accent transition-colors">Our Mission</h3>
+              <p className="text-white/70 leading-relaxed text-base md:text-lg relative z-10">
                 To deliver construction solutions across India that stand as symbols of quality, safety, and trust. We empower every family to build their dream home without compromise.
               </p>
             </motion.div>
@@ -172,13 +173,14 @@ export default function About() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6, delay: 0.1 }}
-              className="glass-card p-8 md:p-10 hover-lift"
+              className="glass-card p-8 md:p-10 hover-lift group relative overflow-hidden rounded-2xl border border-white/10 hover:border-accent/40 transition-all duration-500"
             >
-              <div className="w-14 h-14 rounded-2xl bg-accent/20 flex items-center justify-center mb-6 text-accent">
+              <div className="absolute inset-0 bg-gradient-to-br from-accent/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none" />
+              <div className="w-14 h-14 rounded-2xl bg-accent/10 border border-accent/20 flex items-center justify-center mb-6 text-accent group-hover:scale-110 transition-transform duration-500 shadow-[0_0_15px_rgba(234,179,8,0.2)]">
                 <Eye className="w-7 h-7" />
               </div>
-              <h3 className="text-2xl md:text-3xl font-heading font-bold text-white mb-4">Our Vision</h3>
-              <p className="text-white/70 leading-relaxed text-base md:text-lg">
+              <h3 className="text-2xl md:text-3xl font-heading font-bold text-white mb-4 group-hover:text-accent transition-colors">Our Vision</h3>
+              <p className="text-white/70 leading-relaxed text-base md:text-lg relative z-10">
                 To become India's leading construction company, setting benchmarks in innovation, sustainability, and customer satisfaction. We strive to make every project a landmark.
               </p>
             </motion.div>
@@ -270,13 +272,14 @@ export default function About() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: index * 0.1 }}
-                className="glass-card p-6 md:p-8 hover-lift group"
+                className="glass-card p-6 md:p-8 hover-lift group relative overflow-hidden rounded-2xl border border-white/5 hover:border-accent/30 transition-all duration-500"
               >
-                <div className="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center mb-6 group-hover:bg-accent/20 transition-colors">
-                  <value.icon className="w-6 h-6 text-accent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-accent/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+                <div className="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center mb-6 group-hover:bg-accent group-hover:text-charcoal-dark transition-all duration-500 shadow-lg group-hover:shadow-gold/30">
+                  <value.icon className="w-6 h-6 text-accent group-hover:text-charcoal-dark transition-colors" />
                 </div>
-                <h3 className="text-xl font-bold text-white mb-3">{value.title}</h3>
-                <p className="text-white/60 text-sm leading-relaxed">{value.description}</p>
+                <h3 className="text-xl font-bold text-white mb-3 group-hover:text-accent transition-colors">{value.title}</h3>
+                <p className="text-white/60 text-sm leading-relaxed relative z-10">{value.description}</p>
               </motion.div>
             ))}
           </div>
@@ -312,10 +315,10 @@ export default function About() {
                 whileInView={{ opacity: 1, scale: 1 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.4, delay: index * 0.05 }}
-                className="flex items-center space-x-4 bg-white/5 backdrop-blur-sm p-5 rounded-xl border border-white/5 hover:border-accent/30 transition-colors group"
+                className="flex items-center space-x-4 bg-white/5 backdrop-blur-md p-5 rounded-2xl border border-white/10 hover:border-accent/40 hover:bg-white/10 transition-all duration-300 group shadow-lg hover:shadow-gold/10"
               >
-                <CheckCircle className="w-6 h-6 text-accent/50 group-hover:text-accent transition-colors shrink-0" />
-                <span className="text-white/90 font-medium text-base md:text-lg">{achievement}</span>
+                <CheckCircle className="w-6 h-6 text-accent/50 group-hover:text-accent transition-all duration-300 shrink-0 group-hover:scale-110" />
+                <span className="text-white/90 font-medium text-base md:text-lg group-hover:text-white transition-colors">{achievement}</span>
               </motion.div>
             ))}
           </div>

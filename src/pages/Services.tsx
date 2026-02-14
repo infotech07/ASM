@@ -131,8 +131,8 @@ export default function Services() {
       {/* Hero Section */}
       <section className="relative pt-32 pb-12 md:pt-48 md:pb-24 overflow-hidden">
         <img src={heroServicesImg} alt="Our Services" className="absolute inset-0 w-full h-full object-cover" />
-        <div className="absolute inset-0 bg-charcoal/90" />
-        <div className="absolute inset-0 bg-gradient-to-b from-transparent via-charcoal/50 to-charcoal" />
+        <div className="absolute inset-0 bg-charcoal/50" />
+        <div className="absolute inset-0 bg-gradient-to-b from-transparent via-charcoal/30 to-charcoal" />
 
         <div className="container mx-auto px-4 relative z-10">
           <motion.div
@@ -175,18 +175,20 @@ export default function Services() {
               >
                 {/* Image */}
                 <div className={`relative group ${index % 2 === 1 ? "lg:col-start-2" : ""}`}>
-                  <div className="aspect-[16/10] rounded-2xl overflow-hidden shadow-2xl border border-white/10">
+                  <div className="aspect-[16/10] rounded-2xl overflow-hidden shadow-2xl border border-white/10 group-hover:border-accent/30 transition-all duration-700 relative z-10">
                     <img
                       src={service.image}
                       alt={service.title}
-                      className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                      className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110"
                       loading="lazy"
                     />
-                    <div className="absolute inset-0 bg-charcoal/20 group-hover:bg-transparent transition-colors duration-500" />
+                    <div className="absolute inset-0 bg-charcoal/10 group-hover:bg-transparent transition-colors duration-500" />
+                    {/* Gold Overlay Sheen */}
+                    <div className="absolute inset-0 bg-gradient-to-tr from-accent/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-700 mix-blend-overlay" />
                   </div>
 
                   {/* Floating Icon */}
-                  <div className="absolute -bottom-6 -right-6 bg-charcoal-light border border-white/10 p-4 md:p-6 rounded-2xl shadow-xl glass-panel">
+                  <div className="absolute -bottom-6 -right-6 bg-charcoal-light border border-white/10 p-4 md:p-6 rounded-2xl shadow-xl glass-panel group-hover:scale-110 transition-transform duration-500 z-20 hover:shadow-gold/20 hover:border-accent/30">
                     <service.icon className="w-8 h-8 md:w-10 md:h-10 text-accent" />
                   </div>
                 </div>
@@ -197,8 +199,12 @@ export default function Services() {
                     <div className="inline-flex items-center px-3 py-1 bg-accent/10 border border-accent/20 rounded-full mb-4">
                       <span className="text-accent text-xs md:text-sm font-medium uppercase tracking-wider">{service.tagline}</span>
                     </div>
-                    <h2 className="text-3xl sm:text-4xl md:text-5xl font-heading font-bold text-white mb-4 bg-clip-text text-transparent bg-gradient-to-r from-white to-white/70">
-                      {service.title}
+                    <h2 className="text-3xl sm:text-4xl md:text-5xl font-heading font-bold text-white mb-4">
+                      {service.title.split(' ').map((word, i, arr) => (
+                        <span key={i} className={i === arr.length - 1 ? "text-gradient-gold" : ""}>
+                          {word}{" "}
+                        </span>
+                      ))}
                     </h2>
                     <p className="text-white/70 leading-relaxed text-base md:text-lg font-light">
                       {service.description}
@@ -245,7 +251,7 @@ export default function Services() {
                       </Button>
                     </a>
                     <Link to="/contact">
-                      <Button size="lg" variant="outline" className="border-white/10 text-white hover:bg-white/5 rounded-full px-8 backdrop-blur-sm">
+                      <Button size="lg" variant="outline" className="bg-transparent border-white/10 text-white hover:bg-white/5 rounded-full px-8 backdrop-blur-sm">
                         Learn More
                         <ArrowRight className="w-4 h-4 ml-2" />
                       </Button>
@@ -259,27 +265,35 @@ export default function Services() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 bg-gradient-to-br from-accent via-yellow-500 to-amber-600 relative overflow-hidden">
-        <div className="absolute inset-0 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-20 mix-blend-overlay" />
+      <section className="py-20 bg-charcoal-dark relative overflow-hidden">
+        {/* Static Premium Background - Deep Charcoal with Gold Glow */}
+        <div className="absolute inset-0 bg-charcoal-dark" />
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(212,175,55,0.15)_0%,transparent_70%)]" />
+        <div className="absolute inset-0 bg-black/20 backdrop-blur-[1px]" />
+
+        {/* Pattern Overlay */}
+        <div className="absolute inset-0 opacity-10 mix-blend-overlay pointer-events-none">
+          <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCA2MCA2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZyBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPjxnIGZpbGw9IiNmZmZmZmYiIGZpbGwtb3BhY2l0eT0iMC40Ij48cGF0aCBkPSJNMzYgMzRoLTJ2LTRoMnY0em0wLTZoLTJ2LTRoMnY0em0tNiA2aC0ydi00aDJ2NHptMC02aC0ydi00aDJ2NHptLTYgNmgtMnYtNGgydjR6bTAtNmgtMnYtNGgydjR6Ii8+PC9nPjwvZz48L3N2Zz4=')] bg-repeat" />
+        </div>
 
         <div className="container mx-auto px-4 relative z-10 text-center">
           <div className="max-w-3xl mx-auto">
             <h2 className="text-3xl sm:text-4xl md:text-5xl font-heading font-bold text-white mb-6 drop-shadow-md">
-              Ready to Start Your <span className="text-charcoal-dark">Dream Project</span>?
+              Ready to Start Your <span className="text-gradient-gold">Dream Project</span>?
             </h2>
             <p className="text-white/90 mb-8 text-lg font-medium max-w-2xl mx-auto">
               Contact us today for a complimentary consultation. We'll listen to your vision and provide the perfect construction solution.
             </p>
 
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-8 text-white/90 text-sm font-medium">
-              <div className="bg-white/10 backdrop-blur-sm px-4 py-2 rounded-full border border-white/20">
-                <a href="tel:+917724014274" className="hover:text-charcoal-dark transition-colors flex items-center gap-2">
-                  <Phone className="w-4 h-4" /> Akram Shaikh: +91 7724-014274
+              <div className="bg-white/5 backdrop-blur-sm px-6 py-3 rounded-full border border-white/10 shadow-lg hover:scale-105 transition-transform hover:bg-white/10">
+                <a href="tel:+917724014274" className="hover:text-accent transition-colors flex items-center gap-2 font-medium text-white/90">
+                  <Phone className="w-4 h-4 text-accent" /> Akram Shaikh: +91 7724-014274
                 </a>
               </div>
-              <div className="bg-white/10 backdrop-blur-sm px-4 py-2 rounded-full border border-white/20">
-                <a href="tel:+917869067365" className="hover:text-charcoal-dark transition-colors flex items-center gap-2">
-                  <Phone className="w-4 h-4" /> Irfan Shaikh: +91 78690-67365
+              <div className="bg-white/5 backdrop-blur-sm px-6 py-3 rounded-full border border-white/10 shadow-lg hover:scale-105 transition-transform hover:bg-white/10">
+                <a href="tel:+917869067365" className="hover:text-accent transition-colors flex items-center gap-2 font-medium text-white/90">
+                  <Phone className="w-4 h-4 text-accent" /> Irfan Shaikh: +91 78690-67365
                 </a>
               </div>
             </div>
@@ -291,16 +305,16 @@ export default function Services() {
                 rel="noopener noreferrer"
                 className="w-full sm:w-auto"
               >
-                <Button size="xl" className="bg-charcoal-dark hover:bg-black text-white px-10 rounded-full w-full sm:w-auto shadow-2xl hover:scale-105 transition-transform duration-300">
+                <Button size="lg" className="bg-gradient-gold hover:bg-accent text-charcoal-dark px-10 rounded-full w-full sm:w-auto shadow-gold/20 hover:shadow-gold/40 shadow-xl hover:scale-105 transition-transform duration-300 font-bold">
                   <Phone className="w-5 h-5 mr-3" />
                   Free Consultation
                 </Button>
               </a>
               <Link to="/contact" className="w-full sm:w-auto">
                 <Button
-                  size="xl"
+                  size="lg"
                   variant="outline"
-                  className="bg-white/10 border-white/30 text-white hover:bg-white/20 px-10 rounded-full w-full sm:w-auto backdrop-blur-md"
+                  className="bg-white/5 hover:bg-white/10 text-white border-white/20 backdrop-blur-md px-10 rounded-full w-full sm:w-auto shadow-lg transition-all duration-300"
                 >
                   Contact Us
                   <ArrowRight className="w-5 h-5 ml-2" />

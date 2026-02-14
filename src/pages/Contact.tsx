@@ -118,8 +118,8 @@ export default function Contact() {
       {/* Hero Section */}
       <section className="relative pt-32 pb-12 md:pt-48 md:pb-24 overflow-hidden">
         <img src={heroContactImg} alt="Contact Us" className="absolute inset-0 w-full h-full object-cover" />
-        <div className="absolute inset-0 bg-charcoal/90" />
-        <div className="absolute inset-0 bg-gradient-to-b from-transparent via-charcoal/50 to-charcoal" />
+        <div className="absolute inset-0 bg-charcoal/50" />
+        <div className="absolute inset-0 bg-gradient-to-b from-transparent via-charcoal/30 to-charcoal" />
 
         <div className="container mx-auto px-4 relative z-10">
           <motion.div
@@ -154,7 +154,7 @@ export default function Contact() {
                 viewport={{ once: true }}
                 transition={{ duration: 0.4, delay: index * 0.1 }}
               >
-                <div className="group bg-white/5 backdrop-blur-sm border border-white/10 hover:border-accent/40 rounded-2xl p-6 md:p-8 text-center transition-all duration-300 hover:shadow-2xl hover:shadow-accent/5 h-full flex flex-col items-center">
+                <div className="group bg-white/5 backdrop-blur-md border border-white/10 hover:border-accent/50 rounded-2xl p-6 md:p-8 text-center transition-all duration-500 hover:shadow-[0_0_30px_rgba(234,179,8,0.15)] h-full flex flex-col items-center hover:-translate-y-2">
                   <div className="w-14 h-14 md:w-16 md:h-16 rounded-full bg-gradient-to-br from-accent/20 to-transparent border border-accent/20 flex items-center justify-center mb-4 md:mb-6 group-hover:scale-110 transition-transform duration-300">
                     <info.icon className="w-6 h-6 md:w-8 md:h-8 text-accent" />
                   </div>
@@ -238,7 +238,7 @@ export default function Contact() {
                         value={formData.name}
                         onChange={handleChange}
                         required
-                        className="bg-white/5 border-white/10 focus:border-accent text-white placeholder:text-white/20 h-12 rounded-lg"
+                        className="bg-white/5 border-white/10 focus:border-accent/60 focus:bg-white/10 focus:ring-1 focus:ring-accent/60 text-white placeholder:text-white/20 h-14 rounded-xl transition-all duration-300"
                       />
                     </div>
                     <div className="space-y-2">
@@ -253,7 +253,7 @@ export default function Contact() {
                         value={formData.phone}
                         onChange={handleChange}
                         required
-                        className="bg-white/5 border-white/10 focus:border-accent text-white placeholder:text-white/20 h-12 rounded-lg"
+                        className="bg-white/5 border-white/10 focus:border-accent/60 focus:bg-white/10 focus:ring-1 focus:ring-accent/60 text-white placeholder:text-white/20 h-14 rounded-xl transition-all duration-300"
                       />
                     </div>
                   </div>
@@ -268,7 +268,7 @@ export default function Contact() {
                         placeholder="john@example.com"
                         value={formData.email}
                         onChange={handleChange}
-                        className="bg-white/5 border-white/10 focus:border-accent text-white placeholder:text-white/20 h-12 rounded-lg"
+                        className="bg-white/5 border-white/10 focus:border-accent/60 focus:bg-white/10 focus:ring-1 focus:ring-accent/60 text-white placeholder:text-white/20 h-14 rounded-xl transition-all duration-300"
                       />
                     </div>
                     <div className="space-y-2">
@@ -279,7 +279,7 @@ export default function Contact() {
                         placeholder="Project Enquiry"
                         value={formData.subject}
                         onChange={handleChange}
-                        className="bg-white/5 border-white/10 focus:border-accent text-white placeholder:text-white/20 h-12 rounded-lg"
+                        className="bg-white/5 border-white/10 focus:border-accent/60 focus:bg-white/10 focus:ring-1 focus:ring-accent/60 text-white placeholder:text-white/20 h-14 rounded-xl transition-all duration-300"
                       />
                     </div>
                   </div>
@@ -296,7 +296,7 @@ export default function Contact() {
                       onChange={handleChange}
                       required
                       rows={5}
-                      className="bg-white/5 border-white/10 focus:border-accent text-white placeholder:text-white/20 resize-none rounded-lg p-4"
+                      className="bg-white/5 border-white/10 focus:border-accent/60 focus:bg-white/10 focus:ring-1 focus:ring-accent/60 text-white placeholder:text-white/20 resize-none rounded-xl p-4 transition-all duration-300"
                     />
                   </div>
 
@@ -334,8 +334,8 @@ export default function Contact() {
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  <Button className="bg-green-600 hover:bg-green-700 text-white border-none shadow-lg shadow-green-900/20">
-                    <MessageCircle className="w-4 h-4 mr-2" />
+                  <Button className="bg-[#25D366] hover:bg-[#128C7E] text-white border-none shadow-lg shadow-[#25D366]/20 font-bold px-6 py-6 rounded-xl hover:scale-105 transition-transform">
+                    <MessageCircle className="w-5 h-5 mr-2" />
                     Chat Now
                   </Button>
                 </a>

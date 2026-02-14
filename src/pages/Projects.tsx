@@ -104,8 +104,8 @@ export default function Projects() {
       {/* Hero Section */}
       <section className="relative pt-32 pb-12 md:pt-48 md:pb-24 overflow-hidden">
         <img src={heroProjectsImg} alt="Our Projects" className="absolute inset-0 w-full h-full object-cover" />
-        <div className="absolute inset-0 bg-charcoal/90" />
-        <div className="absolute inset-0 bg-gradient-to-b from-transparent via-charcoal/50 to-charcoal" />
+        <div className="absolute inset-0 bg-charcoal/50" />
+        <div className="absolute inset-0 bg-gradient-to-b from-transparent via-charcoal/30 to-charcoal" />
 
         <div className="container mx-auto px-4 relative z-10">
           <motion.div
@@ -172,9 +172,9 @@ export default function Projects() {
                 <button
                   key={filter}
                   onClick={() => setActiveFilter(filter)}
-                  className={`px-4 py-1.5 rounded-full text-sm font-medium transition-all duration-300 border ${activeFilter === filter
-                    ? "bg-accent/10 border-accent text-accent shadow-[0_0_15px_rgba(234,179,8,0.3)]"
-                    : "bg-white/5 border-white/10 text-white/60 hover:border-white/30 hover:text-white"
+                  className={`px-6 py-2 rounded-full text-sm font-medium transition-all duration-300 border backdrop-blur-md ${activeFilter === filter
+                    ? "bg-accent text-charcoal-dark border-accent shadow-[0_0_20px_rgba(234,179,8,0.4)] scale-105 font-bold"
+                    : "bg-white/5 border-white/10 text-white/60 hover:border-accent/40 hover:text-white"
                     }`}
                 >
                   {filter}
@@ -213,7 +213,7 @@ export default function Projects() {
                   exit={{ opacity: 0, scale: 0.9 }}
                   transition={{ duration: 0.4 }}
                 >
-                  <div className="group relative bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl overflow-hidden hover:border-accent/40 transition-all duration-500 hover:shadow-2xl hover:shadow-accent/5 h-full flex flex-col">
+                  <div className="group relative bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl overflow-hidden hover:border-accent/40 transition-all duration-500 hover:shadow-2xl hover:shadow-gold/10 h-full flex flex-col hover:-translate-y-2">
                     {/* Image Container */}
                     <div
                       className="relative aspect-[16/10] overflow-hidden cursor-pointer"
@@ -230,18 +230,18 @@ export default function Projects() {
                       <div className="absolute inset-0 bg-gradient-to-t from-charcoal via-charcoal/20 to-transparent opacity-60 group-hover:opacity-40 transition-opacity duration-500" />
 
                       {/* Hover Search Icon */}
-                      <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-charcoal/40 backdrop-blur-[2px]">
-                        <div className="w-12 h-12 rounded-full bg-white/10 border border-white/20 flex items-center justify-center backdrop-blur-md">
-                          <Search className="w-6 h-6 text-white" />
+                      <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-500 bg-charcoal/40 backdrop-blur-[2px] scale-90 group-hover:scale-100">
+                        <div className="w-16 h-16 rounded-full bg-accent/90 border border-white/20 flex items-center justify-center backdrop-blur-md shadow-2xl hover:scale-110 transition-transform text-charcoal-dark">
+                          <Search className="w-8 h-8" />
                         </div>
                       </div>
 
                       {/* Status Badges */}
-                      <div className="absolute top-4 left-4 flex flex-wrap gap-2">
+                      <div className="absolute top-4 left-4 flex flex-wrap gap-2 z-20">
                         <span
-                          className={`px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider ${project.status === "Completed"
-                            ? "bg-green-500/20 text-green-400 border border-green-500/30 backdrop-blur-md"
-                            : "bg-amber-500/20 text-amber-400 border border-amber-500/30 backdrop-blur-md"
+                          className={`px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider backdrop-blur-xl shadow-lg border ${project.status === "Completed"
+                            ? "bg-emerald-500/20 text-emerald-300 border-emerald-500/30"
+                            : "bg-amber-500/20 text-amber-300 border-amber-500/30"
                             }`}
                         >
                           {project.status}
